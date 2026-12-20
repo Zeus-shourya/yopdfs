@@ -5,19 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YoPdfs is now MiThinkBot</title>
 <meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://zeus-shourya.github.io/mithinkbot/">
+<link rel="canonical" href="https://mithinkbot.com/">
 <script>
-  // keep the exact page, query and #hash: /yopdfs/merge-pdf/?x → /mithinkbot/merge-pdf/?x
+  // keep the exact page, query and #hash: /yopdfs/merge-pdf/?x → mithinkbot.com/merge-pdf/?x
   (function () {
-    var p = location.pathname.replace(/^\/yopdfs(?=\/|$)/, "/mithinkbot");
-    if (p.indexOf("/mithinkbot") !== 0) p = "/mithinkbot/";
-    location.replace(p + location.search + location.hash);
+    var p = location.pathname.replace(/^\/yopdfs(?=\/|$)/, "") || "/";
+    location.replace("https://mithinkbot.com" + p + location.search + location.hash);
   })();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=https://zeus-shourya.github.io/mithinkbot/"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url=https://mithinkbot.com/"></noscript>
 <style>body{font:16px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#fcfaf6;color:#1f1a3d}a{color:#8a3ffc}</style>
 </head>
 <body>
-<p>YoPdfs is now <b>MiThinkBot</b>. Taking you to <a href="https://zeus-shourya.github.io/mithinkbot/">zeus-shourya.github.io/mithinkbot</a>…</p>
+<p>YoPdfs is now <b>MiThinkBot</b>. Taking you to <a href="https://mithinkbot.com/">mithinkbot.com</a>…</p>
 </body>
 </html>
